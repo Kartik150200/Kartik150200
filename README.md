@@ -1,6 +1,8 @@
 ## Hi there 👋
 
-I’m a dedicated Full Stack Developer specializing in enterprise-grade web applications. I bring over 3 years of experience building robust, scalable solutions using React, Spring Boot, and MongoDB while incorporating real-time features and offline sync capabilities. Passionate about clean, testable code and efficient delivery pipelines, I thrive in Agile environments and take pride in delivering high-quality, maintainable software.
+A software developer specialzing in frontend development and open-source as well as back-end development, passionate about learning and building open-source software. In my spare time, I enjoy developing personal projects.
+
+Over the years, I’ve worked with a variety of tools and languages, including JavaScript, Spring Boot, Python, TypeScript, HTML, CSS, React.js, Express.js, Next.js
 
 <!--
 **Kartik150200/Kartik150200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
